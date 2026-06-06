@@ -103,6 +103,13 @@ exports/movimientos.csv
 
 Estas carpetas estan ignoradas por Git para no subir datos personales al repositorio.
 
+## Seguridad
+
+- Los movimientos en `data/` y exportaciones en `exports/` estan ignorados por Git.
+- No subas archivos CSV o JSON con datos financieros personales.
+- GitHub Actions usa permisos minimos de lectura para ejecutar pruebas.
+- Dependabot revisa las acciones de GitHub cada semana.
+
 ## Habilidades que demuestra
 
 - Manejo de listas, diccionarios, funciones y modulos.
